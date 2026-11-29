@@ -1,0 +1,13 @@
+"""Spec page: Kia Telluride ground clearance. Figure copied from Kia's 2026/2027 full-line brochure and Kia's 2027 Telluride page."""
+KEY = ('kia', 'telluride', 'ground-clearance')
+MAKE, MODEL, TOPIC_LABEL = 'Kia', 'Telluride', 'Ground clearance'
+PUBLISH = True
+PUBLISH_AT = '2026-11-30'
+
+TITLE = 'Kia Telluride Ground Clearance: 9.1 in on X-Pro (2027)'
+SEO_TITLE = 'Kia Telluride Ground Clearance: 9.1 in on X-Pro (2027)'
+META = "Kia Telluride ground clearance from Kia's 2027 brochure and model page: 9.1 inches on X-Pro models. Kia prints no figure for the other trims there."
+
+FAQ = [('What is the ground clearance of a 2027 Kia Telluride?', "9.1 inches on X-Pro models, by Kia's brochure and its Telluride page."), ('What is the ground clearance of the LX, S, EX or SX?', "Kia's brochure and model page print a ground clearance figure only for X-Pro models, so this page gives no figure for the other trims."), ('Why is the X-Pro figure tied to the trim?', 'Kia lists it as part of the X-Pro equipment: the brochure names an X-Pro suspension with 9.1 inches of ground clearance, with 18-inch wheels and all-terrain tires.')]
+
+PAGE = {'answer': "The 2027 Kia Telluride X-Pro has 9.1 inches of ground clearance, according to Kia's brochure and its Telluride page. Kia prints no ground clearance figure for the other trims in those two documents.", 'reviewed': '2026-11-28', 'covers': 'Model year 2027', 'not_covered': "2026 and earlier model years, and the 2027 trims other than X-Pro: Kia's brochure and model page print no figure for them.", 'sections': [{'id': 'clearance', 'h': 'Ground clearance (2027)', 'table': {'head': ['Trim', 'Ground clearance', 'How Kia prints it'], 'rows': [['X-Pro models', '9.1 in', '"9.1-inch Ground Clearance (X-Pro models)"; "X-Pro w/ 9.1-in. ground clearance & all-terrain tires"', [1, 2]]]}, 'notes': ['The brochure marks the figure as an optional feature available only on certain trims.']}], 'check': ['Ground clearance is measured on an unloaded vehicle at its lowest point; passengers, cargo and a trailer on the hitch lower it.', 'A hitch receiver, running boards or a skid plate can sit lower than the published figure. Measure your own vehicle before a trail.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['running-boards', 'lift-kits', 'hitches'], 'sources': [('Kia, 2026/2027 full-line brochure, 2027 Telluride pages (kia.com, read 28 Nov 2026)', 'https://www.kia.com/content/dam/kia/us/brochures/KIA_Full-Line_Brochure.pdf'), ('Kia, 2027 Telluride model page (kia.com, read 28 Nov 2026)', 'https://www.kia.com/us/en/telluride')]}

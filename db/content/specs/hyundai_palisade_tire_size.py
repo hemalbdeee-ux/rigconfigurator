@@ -1,0 +1,13 @@
+"""Spec page: Hyundai Palisade tire sizes. Figures copied from Hyundai's 2026 Palisade Specifications & Features sheet."""
+KEY = ('hyundai', 'palisade', 'tire-size')
+MAKE, MODEL, TOPIC_LABEL = 'Hyundai', 'Palisade', 'Tire size'
+PUBLISH = True
+PUBLISH_AT = '2026-12-01'
+
+TITLE = 'Hyundai Palisade Tire Size: 235/65R18 to 265/45R21 (2026)'
+SEO_TITLE = 'Hyundai Palisade Tire Size: 235/65R18 to 265/45R21 (2026)'
+META = "Hyundai Palisade tire sizes from Hyundai's 2026 specifications: 235/65R18, 255/60R18 all-terrain, 255/50R20 and 265/45R21, with wheel sizes."
+
+FAQ = [('What size tires are on a 2026 Hyundai Palisade?', 'Hyundai lists four sizes: 235/65 R18 106H, 255/60 R18 108H (marked AT), 255/50 R20 109V XL and 265/45 R21 108V XL.'), ('Which size is on my trim?', 'Read the sidewall or the tire placard on the driver door jamb. This page does not name the trim for each size because the trim columns of the sheet could not be matched with certainty.'), ('Does the Palisade have a spare tire?', 'Hyundai lists a T155/90R18 compact spare and, in the same table, a tire mobility kit marked for Hybrid models.')]
+
+PAGE = {'answer': "Hyundai's 2026 Palisade specifications list four tire sizes: 235/65 R18, 255/60 R18 (marked AT), 255/50 R20 and 265/45 R21. The compact spare is a T155/90R18.", 'covers': 'Model year 2026', 'not_covered': "2025 and earlier model years, and tire pressures. The trim is not named for each size: the two reads of Hyundai's table did not agree on how the trim columns line up.", 'sections': [{'id': 'tires', 'h': 'Wheel and tire sizes (2026)', 'table': {'head': ['Wheel', 'Tire', "Hyundai's tag"], 'rows': [['18 x 8.0J alloy', '235/65 R18 106H', 'None', 1], ['18 x 7.5J alloy', '255/60 R18 108H', 'AT', 1], ['20 x 8.0J alloy', '255/50 R20 109V', 'XL', 1], ['21 x 8.5J alloy', '265/45 R21 108V', 'XL', 1], ['Compact spare', 'T155/90R18', 'None', 1]]}, 'notes': ['Each size is marked standard on some trims and absent on the others.', 'The same table lists a Tire Mobility Kit (TMK) marked "HEV" on several trims, where the spare row is marked "ICE".']}], 'check': ['Read the full size, load index and speed rating from your tire sidewall and match all three when you buy.', 'Tire pressures are on the placard on the driver door jamb.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['lift-kits', 'running-boards', 'floor-mats'], 'sources': [('Hyundai Newsroom, 2026 Palisade Specifications & Features (PDF, hyundainews.com)', 'https://www.hyundainews.com/assets/documents/original/68669-2026PalisadeSpecsFeatures110325dj.pdf')], 'reviewed': '2026-11-29'}

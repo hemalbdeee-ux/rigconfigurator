@@ -1,0 +1,13 @@
+"""Spec page: Jeep Gladiator towing capacity. Figures copied from Jeep's 2026 Gladiator pages on jeep.com."""
+KEY = ('jeep', 'gladiator', 'towing-capacity')
+MAKE, MODEL, TOPIC_LABEL = 'Jeep', 'Gladiator', 'Towing capacity'
+PUBLISH = True
+PUBLISH_AT = '2026-11-28'
+
+TITLE = 'Jeep Gladiator Towing Capacity: Up to 7,700 lb (2026)'
+SEO_TITLE = 'Jeep Gladiator Towing Capacity: Up to 7,700 lb (2026)'
+META = "Jeep Gladiator towing capacity from Jeep's 2026 pages: a maximum of 7,700 pounds with the available tow packages. Jeep names the Sport S for that figure."
+
+FAQ = [('How much can a 2026 Jeep Gladiator tow?', 'Up to a maximum of 7,700 pounds when equipped with available tow packages, by the FAQ on jeep.com.'), ('Which Gladiator tows 7,700 pounds?', "Jeep's Utility page states the 7,700-pound gas towing capacity for Sport S models. Jeep's pages do not print a figure for each of the other trims."), ('Is 7,700 pounds the limit for my Gladiator?', "It is the maximum Jeep publishes for the 2026 lineup, not a figure for every truck. The rating for your own truck depends on trim and equipment and is in your owner's manual.")]
+
+PAGE = {'answer': "The 2026 Jeep Gladiator can tow up to a maximum of 7,700 pounds when equipped with available tow packages, according to Jeep. Jeep's Utility page states that figure for Sport S models.", 'covers': 'Model year 2026', 'not_covered': "2020 to 2025, and the towing figure for each 2026 trim other than the lineup maximum: Jeep's 2026 pages print one maximum only.", 'sections': [{'id': 'towing', 'h': 'Maximum towing capacity (2026)', 'table': {'head': ['Where Jeep states it', 'Figure', 'Condition Jeep attaches'], 'rows': [['Gladiator FAQ', '7,700 pounds', 'Maximum, when equipped with available tow packages', 1], ['Gladiator Utility page', '7,700 pounds', 'Gas towing capacity, on Sport S models', 2]]}, 'notes': ['Both pages give the same lineup maximum. Neither prints a towing figure trim by trim, so a Rubicon, Mojave or other trim is not covered here.']}], 'check': ['Add up the trailer and everything loaded on it, then compare the total with the figure for your vehicle.', "Read the labels on the driver's door jamb: a full load of passengers and cargo leaves less for a trailer.", "Check the tongue weight limit in your owner's manual before choosing a hitch or a ball mount.", "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['hitches', 'bike-racks', 'tonneau-covers'], 'sources': [('Jeep, 2026 Jeep Gladiator FAQ (jeep.com, read 27 Nov 2026)', 'https://www.jeep.com/gladiator/faq.html'), ('Jeep, 2026 Jeep Gladiator Utility: towing capacity and payload (jeep.com, read 27 Nov 2026)', 'https://www.jeep.com/gladiator/utility.html')], 'reviewed': '2026-11-27'}

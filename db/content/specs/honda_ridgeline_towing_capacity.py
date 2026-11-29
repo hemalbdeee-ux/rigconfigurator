@@ -1,0 +1,13 @@
+"""Spec page: Honda Ridgeline towing capacity. Figure copied from Honda's 2026 Ridgeline Specifications & Features sheet."""
+KEY = ('honda', 'ridgeline', 'towing-capacity')
+MAKE, MODEL, TOPIC_LABEL = 'Honda', 'Ridgeline', 'Towing capacity'
+PUBLISH = True
+PUBLISH_AT = '2026-11-30'
+
+TITLE = 'Honda Ridgeline Towing Capacity: 5,000 lb (2026)'
+SEO_TITLE = 'Honda Ridgeline Towing Capacity: 5,000 lb (2026)'
+META = "Honda Ridgeline towing capacity from Honda's 2026 specifications: 5,000 lb on every trim, Sport, RTL, TrailSport and Black Edition."
+
+FAQ = [('How much can a 2026 Honda Ridgeline tow?', "5,000 lb, by Honda's 2026 specifications. The figure is the same on Sport, RTL, TrailSport and Black Edition."), ('Does the TrailSport tow more?', 'No. Honda prints 5,000 lb across all four trims.'), ('Is there a condition on the figure?', "Honda attaches a footnote to the towing capacity row. Read the towing section of your owner's manual for the equipment the rating depends on."), ('What about older Ridgelines?', '2025 and earlier model years are not on this page yet. Do not carry the figure back to an older truck.')]
+
+PAGE = {'answer': "The 2026 Honda Ridgeline tows 5,000 lb, according to Honda's specifications. Honda prints the same figure for all four trims and attaches a footnote to it.", 'reviewed': '2026-11-28', 'covers': 'Model year 2026', 'not_covered': "2025 and earlier model years: Honda's figures for those years are not on this page yet.", 'sections': [{'id': 'towing', 'h': 'Towing capacity by trim (2026)', 'table': {'head': ['Trim', 'Towing capacity'], 'rows': [['Sport', '5,000 lb', 1], ['RTL', '5,000 lb', 1], ['TrailSport', '5,000 lb', 1], ['Black Edition', '5,000 lb', 1]]}, 'notes': ['Honda prints the value once under Sport and a "<<" mark under the other trims; this page reads that mark as "same as the cell to its left".', 'Honda marks the towing capacity row with a footnote number; the footnote text is not reproduced here.']}], 'check': ["Use the towing section of your owner's manual: it gives the trailer weight, the tongue weight and the equipment the rating depends on.", "Add the trailer's tongue weight to passengers and cargo and keep the total under the payload on the door-jamb label.", 'A hitch receiver has its own weight rating stamped on it. The lowest rating in the chain is your limit.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['hitches', 'tonneau-covers', 'bike-racks'], 'sources': [('Honda Newsroom, 2026 Honda Ridgeline Specifications & Features (9 Sep 2025)', 'https://hondanews.com/en-US/honda-automobiles/releases/release-cc341be273b56f82f9ccdc8fe2000550-2026-honda-ridgeline-specifications-features')]}

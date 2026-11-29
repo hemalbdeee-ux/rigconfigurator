@@ -1,0 +1,13 @@
+"""Spec page: Subaru Crosstrek tire size. Figures copied from Subaru's 2025 Crosstrek trim comparison."""
+KEY = ('subaru', 'crosstrek', 'tire-size')
+MAKE, MODEL, TOPIC_LABEL = 'Subaru', 'Crosstrek', 'Tire size'
+PUBLISH = True
+PUBLISH_AT = '2026-11-27'
+
+TITLE = 'Subaru Crosstrek Tire Size by Trim: 17 and 18 Inch (2025)'
+SEO_TITLE = 'Subaru Crosstrek Tire Size by Trim (2025)'
+META = "Subaru Crosstrek tire sizes from Subaru's 2025 spec comparison: 225/60 R17 on Base and Premium, 225/55 R18 on Sport and Limited, all-terrain on Wilderness."
+
+FAQ = [('What size tires are on a 2025 Subaru Crosstrek?', '225/60 R17 99H all-season tires on the Base and Premium, and 225/55 R18 98V all-season tires on the Sport and Limited.'), ('What tires does the Crosstrek Wilderness have?', 'Subaru lists 225/60 R17 99T all-terrain tires on 17 x 7.0-inch matte-black alloy wheels.'), ('Does the 2025 Crosstrek have a spare tire?', "Subaru's 2025 comparison lists a temporary use T145/80 D17 spare tire as standard on all five trims.")]
+
+PAGE = {'answer': "The 2025 Subaru Crosstrek wears 225/60 R17 tires on the Base and Premium and 225/55 R18 on the Sport and Limited, according to Subaru's trim comparison. The Wilderness has 225/60 R17 all-terrain tires.", 'covers': 'Model year 2025', 'not_covered': '2024, 2026 and earlier generations, and tire pressures.', 'sections': [{'id': 'tires', 'h': 'Tires and wheels by trim (2025)', 'table': {'head': ['Trim', 'Tire', 'Wheel'], 'rows': [['Base', '225/60 R17 99H all-season', '17 x 7.0-inch aluminum-alloy, dark gray finish', 1], ['Premium', '225/60 R17 99H all-season', '17 x 7.0-inch aluminum-alloy, dark gray with machine finish', 1], ['Sport', '225/55 R18 98V all-season', '18 x 7.0-inch aluminum-alloy, dark gray finish', 1], ['Limited', '225/55 R18 98V all-season', '18 x 7.0-inch aluminum-alloy, dark gray with machine finish', 1], ['Wilderness', '225/60 R17 99T all-terrain', '17 x 7.0-inch aluminum-alloy, matte-black finish', 1]]}, 'notes': ['Subaru lists a temporary use T145/80 D17 spare tire as standard on all five trims.']}], 'check': ["Read the size on your own tire sidewall and on the tire placard on the driver's door jamb; that placard also gives the pressures.", 'Replace tires with the size, load index and speed rating on the placard unless a tire professional confirms another fits.', 'On an all-wheel-drive vehicle, keep all four tires the same size and similar in wear.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['floor-mats', 'roof-racks', 'lift-kits'], 'sources': [('Subaru, 2025 Crosstrek Compare Specs (trim comparison)', 'https://www.subaru.com/services/vehicles/pdf/trimComparison/2025/CTK')], 'reviewed': '2026-11-25'}

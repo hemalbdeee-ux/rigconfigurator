@@ -1,0 +1,13 @@
+"""Spec page: Toyota Sequoia ground clearance. Figures copied from Toyota's 2024 Sequoia brochure specification table."""
+KEY = ('toyota', 'sequoia', 'ground-clearance')
+MAKE, MODEL, TOPIC_LABEL = 'Toyota', 'Sequoia', 'Ground clearance'
+PUBLISH = True
+PUBLISH_AT = '2026-11-26'
+
+TITLE = 'Toyota Sequoia Ground Clearance: 8.6 in, 9.1 in TRD Pro (2024)'
+SEO_TITLE = 'Toyota Sequoia Ground Clearance: 8.6 to 9.1 in (2024)'
+META = "Toyota Sequoia ground clearance from Toyota's 2024 spec table: 8.6 inches minimum for SR5, Limited, Platinum and Capstone, and 9.1 inches for the TRD Pro."
+
+FAQ = [('What is the ground clearance of a 2024 Toyota Sequoia?', '8.6 inches for the SR5, Limited, Platinum and Capstone, and 9.1 inches for the TRD Pro. Toyota prints these as minimum ground clearance.'), ('Which Sequoia has the most ground clearance?', "The TRD Pro, at 9.1 inches in Toyota's 2024 table, half an inch more than the other four grades."), ('Does the TRD Off-Road Package change the figure?', "Toyota's table prints one figure per grade and no separate figure for the TRD Off-Road Package, so this page does not give one.")]
+
+PAGE = {'answer': "The 2024 Toyota Sequoia has a minimum ground clearance of 8.6 inches on the SR5, Limited, Platinum and Capstone, and 9.1 inches on the TRD Pro, according to Toyota's specification table.", 'covers': 'Model year 2024', 'not_covered': "2023, 2025 and 2026, and the earlier generation (2022 and before): Toyota's figures for these years are not on this page yet.", 'sections': [{'id': 'clearance', 'h': 'Minimum ground clearance by grade (2024)', 'table': {'head': ['Grade', 'Minimum ground clearance'], 'rows': [['SR5', '8.6 in.', 1], ['Limited', '8.6 in.', 1], ['Platinum', '8.6 in.', 1], ['TRD Pro', '9.1 in.', 1], ['Capstone', '8.6 in.', 1]]}, 'notes': ['Toyota prints one figure per grade. It does not split the row by drivetrain, wheel size or package.']}], 'check': ['Minimum ground clearance is measured at the lowest point under the vehicle, so most of the underbody sits higher than this figure.', 'Passengers, cargo and trailer tongue weight compress the suspension and reduce the clearance you actually have.', 'Running boards and a hitch-mounted carrier hang lower than the body: measure them before a rutted trail or a steep driveway.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['running-boards', 'lift-kits', 'hitches'], 'sources': [('Toyota, 2024 Sequoia eBrochure, specifications table', 'https://www.toyota.com/content/dam/toyota/brochures/pdf/2024/sequoia_ebrochure.pdf')], 'reviewed': '2026-11-24'}

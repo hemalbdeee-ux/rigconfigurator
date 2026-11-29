@@ -1,0 +1,13 @@
+"""Spec page: Honda CR-V ground clearance. Figures copied from Honda's 2026 CR-V Specifications & Features sheet."""
+KEY = ('honda', 'cr-v', 'ground-clearance')
+MAKE, MODEL, TOPIC_LABEL = 'Honda', 'CR-V', 'Ground clearance'
+PUBLISH = True
+PUBLISH_AT = '2026-11-27'
+
+TITLE = 'Honda CR-V Ground Clearance: 7.8 in 2WD, 8.2 in AWD (2026)'
+SEO_TITLE = 'Honda CR-V Ground Clearance: 7.8 / 8.2 in (2026)'
+META = "Honda CR-V ground clearance from Honda's 2026 specification sheet: 7.8 inches with 2WD and 8.2 inches with AWD, measured unladen."
+
+FAQ = [('What is the ground clearance of a 2026 Honda CR-V?', "7.8 inches with two-wheel drive and 8.2 inches with all-wheel drive, unladen, by Honda's 2026 specification sheet."), ('Does the CR-V TrailSport sit higher?', 'Not on the sheet: Honda prints 8.2 inches for the TrailSport, the same as the all-wheel-drive figure of the other trims. The TrailSport and the Sport Touring have no 2WD figure.')]
+
+PAGE = {'answer': "The 2026 Honda CR-V has 7.8 inches of ground clearance with 2WD and 8.2 inches with AWD, according to Honda's specification sheet. The TrailSport and the Sport Touring are printed with the AWD figure only, 8.2 inches.", 'covers': 'Model year 2026', 'not_covered': "2023 to 2025 and earlier generations: Honda's figures for those years are not on this page yet. The CR-V e:FCEV has its own Honda sheet and is not included.", 'sections': [{'id': 'clearance', 'h': 'Ground clearance by trim (2026)', 'table': {'head': ['Trim', 'Ground clearance, unladen (2WD / AWD)'], 'rows': [['LX, EX, EX-L, Sport', '7.8 / 8.2 in.', 1], ['TrailSport', '- / 8.2 in.', 1], ['Sport-L', '7.8 / 8.2 in.', 1], ['Sport Touring', '- / 8.2 in.', 1]]}, 'notes': ["Honda's sheet prints a value once and marks the trims to its right as the same; the grouping here follows those marks.", 'A dash in the 2WD position is how the sheet prints the TrailSport and Sport Touring rows.']}], 'check': ['The figure is for an unloaded vehicle on its factory tires; passengers, cargo and a trailer on the hitch lower it.', 'A hitch receiver, a skid plate or running boards can hang lower than the point the maker measured.', 'Different tire sizes change the clearance; compare your sidewall size with the factory size before relying on the figure.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['lift-kits', 'roof-racks', 'floor-mats'], 'sources': [('Honda Newsroom, 2026 Honda CR-V Specifications & Features (25 Aug 2025)', 'https://hondanews.com/en-US/honda-automobiles/releases/release-2ecca7d29f72bf212c56033cca000993-2026-honda-cr-v-specifications-features-updated')], 'reviewed': '2026-11-25'}

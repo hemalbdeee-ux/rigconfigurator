@@ -1,0 +1,13 @@
+"""Spec page: Nissan Pathfinder engine oil capacity. Figure copied from the Specifications section of Nissan's 2026 Pathfinder press kit."""
+KEY = ('nissan', 'pathfinder', 'oil-type-capacity')
+MAKE, MODEL, TOPIC_LABEL = 'Nissan', 'Pathfinder', 'Oil capacity'
+PUBLISH = True
+PUBLISH_AT = '2026-11-28'
+
+TITLE = 'Nissan Pathfinder Oil Capacity: 5.1 Quarts (2026)'
+SEO_TITLE = 'Nissan Pathfinder Oil Capacity: 5.1 Quarts (2026)'
+META = "Nissan Pathfinder engine oil capacity from Nissan's 2026 specifications: 5.1 quarts for the 3.5-liter V6. Nissan's table does not print the oil grade."
+
+FAQ = [('How much oil does a 2026 Nissan Pathfinder take?', "5.1 quarts, by the capacities table in Nissan's 2026 specifications."), ('What type of oil does the Pathfinder use?', "Nissan's specifications give the capacity only. The oil grade and specification are in the owner's manual, and the grade is usually printed on the oil filler cap."), ('Is the oil capacity the same on every trim?', 'Nissan prints one figure, 5.1 quarts, and lists one engine for all four trims, the 3.5-liter VQ35DD V6.')]
+
+PAGE = {'answer': "The 2026 Nissan Pathfinder takes 5.1 quarts of engine oil, according to the capacities table in Nissan's specifications. Nissan lists one engine, the 3.5-liter VQ35DD V6. The table does not print the oil grade.", 'covers': 'Model year 2026', 'not_covered': "The oil grade (viscosity and specification) for any year, and capacities for 2022 to 2025 and earlier generations: Nissan's 2026 specifications print the capacity only.", 'sections': [{'id': 'oil', 'h': 'Engine oil capacity (2026)', 'table': {'head': ['Item', 'As Nissan prints it', 'Applies to'], 'rows': [['Oil (quarts)', '5.1', 'Printed once, in the first (SV) column of the capacities table', 1], ['Engine', 'VQ35DD, 3.5L / 3498cc', 'The one engine Nissan lists', 1]]}, 'notes': ["Nissan's capacities table prints the 5.1 once and leaves the Rock Creek, SL and Platinum cells empty; it gives no other oil figure for any trim.", 'The table does not say whether the figure includes the oil filter.']}], 'check': ["Look up the oil grade and specification in your owner's manual before you buy oil.", 'After an oil change, fill short of the listed capacity, run the engine briefly, wait, then top up to the upper mark on the dipstick.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['floor-mats', 'seat-covers'], 'sources': [('Nissan USA Newsroom, 2026 Nissan Pathfinder Press Kit, Specifications (13 Nov 2025)', 'https://usa.nissannews.com/en-US/releases/2026-nissan-pathfinder-press-kit')], 'reviewed': '2026-11-26'}

@@ -1,0 +1,13 @@
+"""Spec page: Jeep Gladiator payload capacity. Figures copied from Jeep's 2026 Gladiator pages on jeep.com."""
+KEY = ('jeep', 'gladiator', 'payload-capacity')
+MAKE, MODEL, TOPIC_LABEL = 'Jeep', 'Gladiator', 'Payload capacity'
+PUBLISH = True
+PUBLISH_AT = '2026-11-29'
+
+TITLE = 'Jeep Gladiator Payload Capacity: Up to 1,720 lb (2026)'
+SEO_TITLE = 'Jeep Gladiator Payload Capacity: Up to 1,720 lb (2026)'
+META = "Jeep Gladiator payload capacity from Jeep's 2026 pages: an available maximum 4x4 payload of 1,720 pounds. Jeep does not print a figure for each trim."
+
+FAQ = [('What is the payload capacity of a 2026 Jeep Gladiator?', 'Jeep states an available maximum 4x4 payload of 1,720 pounds for the 2026 Gladiator.'), ('Does every Gladiator carry 1,720 pounds?', "No. Jeep words it as an available maximum. The figure for one truck is on the Tire and Loading Information label on the driver's door jamb."), ('Does payload include passengers?', 'Yes. Payload is everything the truck carries: people, cargo in the cab and the bed, added accessories and the tongue weight of a trailer.')]
+
+PAGE = {'answer': "The 2026 Jeep Gladiator has an available maximum 4x4 payload of 1,720 pounds, according to Jeep. That is the lineup maximum; Jeep's pages do not print a payload figure for each trim.", 'covers': 'Model year 2026', 'not_covered': "2020 to 2025, and payload by trim for 2026: Jeep's 2026 pages print the maximum only.", 'sections': [{'id': 'payload', 'h': 'Maximum payload (2026)', 'table': {'head': ['Where Jeep states it', 'Figure', 'As Jeep words it'], 'rows': [['Gladiator Utility page', '1,720 pounds', 'An available Maximum 4x4 Payload', 1], ['Gladiator FAQ, engine answer', '1,720 pounds', 'A 4x4 payload capacity', 2]]}, 'notes': ['Jeep words the figure as an available maximum, so it is not the payload of every trim. Jeep does not print the other figures on these pages.']}], 'check': ["Read the Tire and Loading Information label on the driver's door jamb: it prints the combined weight of occupants and cargo your own truck must not exceed.", 'Count passengers, cargo, accessories added after the truck was built and the tongue weight of a trailer against that figure.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['bed-racks', 'tonneau-covers', 'hitches'], 'sources': [('Jeep, 2026 Jeep Gladiator Utility: towing capacity and payload (jeep.com, read 27 Nov 2026)', 'https://www.jeep.com/gladiator/utility.html'), ('Jeep, 2026 Jeep Gladiator FAQ (jeep.com, read 27 Nov 2026)', 'https://www.jeep.com/gladiator/faq.html')], 'reviewed': '2026-11-27'}

@@ -1,0 +1,13 @@
+"""Spec page: Chevrolet Traverse cargo space. Figures copied from Chevrolet's 2026 and 2027 Traverse pages on chevrolet.com."""
+KEY = ('chevrolet', 'traverse', 'cargo-space')
+MAKE, MODEL, TOPIC_LABEL = 'Chevrolet', 'Traverse', 'Cargo space'
+PUBLISH = True
+PUBLISH_AT = '2026-11-30'
+
+TITLE = 'Chevy Traverse Cargo Space: 98 cu ft Max (2026-2027)'
+SEO_TITLE = 'Chevy Traverse Cargo Space: 98 cu ft Max (2026-2027)'
+META = "Chevy Traverse cargo space from Chevrolet's own pages: 98 cu ft maximum, 56.6 cu ft behind the second row, 22.9 cu ft behind the third (2026, 2027)."
+
+FAQ = [('How much cargo space does a Chevy Traverse have?', "A maximum of 98 cu. ft., by Chevrolet's pages for the 2026 and the 2027 Traverse."), ('How much cargo space is behind the third row of a Traverse?', "22.9 cu. ft., by the FAQ on Chevrolet's 2026 and 2027 Traverse pages."), ('How much cargo space is behind the second row?', '56.6 cu. ft., by the same Chevrolet pages.'), ('Is the figure different on the Z71 or High Country?', 'Chevrolet prints one set of cargo figures per model year and names no trim with them.')]
+
+PAGE = {'answer': 'The Chevrolet Traverse has a maximum cargo volume of 98 cubic feet, with 56.6 cubic feet behind the second row and 22.9 cubic feet behind the third row. Chevrolet prints the same three figures for model years 2026 and 2027.', 'reviewed': '2026-11-28', 'covers': 'Model years 2026 and 2027', 'not_covered': "2025 and earlier model years: Chevrolet's figures for those years are not on this page yet.", 'sections': [{'id': 'cargo', 'h': 'Cargo volume by model year', 'table': {'head': ['Measured', '2027', '2026'], 'rows': [['Maximum cargo volume', '98 cu. ft.', '98 cu. ft.', [1, 2]], ['Behind the second row', '56.6 cu. ft.', '56.6 cu. ft.', [1, 2]], ['Behind the 3rd row', '22.9 cu. ft.', '22.9 cu. ft.', [1, 2]]]}, 'notes': ['Chevrolet attaches footnote marks to these figures; the text of the footnotes is not printed in the page text and is not reproduced here.']}], 'check': ['Measure the floor length and the hatch opening of your own vehicle before buying a cargo liner, a crate or a mattress.', 'Cargo volume is a measure of space, not of weight: the load limit is on the Tire and Loading Information label.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['cargo-boxes', 'roof-racks', 'floor-mats'], 'sources': [('Chevrolet, 2027 Traverse model page (chevrolet.com, read 28 Nov 2026)', 'https://www.chevrolet.com/suvs/traverse'), ('Chevrolet, 2026 Traverse model page (chevrolet.com, read 28 Nov 2026)', 'https://www.chevrolet.com/suvs/previous-year/traverse')]}
