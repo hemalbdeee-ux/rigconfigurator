@@ -1,0 +1,13 @@
+"""Spec page: Ford F-250 bed dimensions. Figures copied from Ford's 2026 Super Duty technical specification sheet."""
+KEY = ('ford', 'f-250', 'bed-dimensions')
+MAKE, MODEL, TOPIC_LABEL = 'Ford', 'F-250', 'Bed size'
+PUBLISH = True
+PUBLISH_AT = '2026-12-06'
+
+TITLE = 'Ford F-250 Bed Size: 6.75-ft and 8-ft Box Dimensions (2026)'
+SEO_TITLE = 'Ford F-250 Bed Size: 6.75-ft and 8-ft Box (2026)'
+META = "Ford F-250 bed dimensions from Ford's 2026 spec sheet: 81.9 in long (6.75-ft box) or 98.1 in (8-ft box), 50.5 in between the wheelhouses, 21.1 in deep."
+
+FAQ = [('How long is the bed on a 2026 Ford F-250?', 'Ford lists an inside length at the floor of 81.9 in for the 6.75-ft box and 98.1 in for the 8-ft box.'), ('How wide is the F-250 bed between the wheel wells?', '50.5 in between the wheelhouses for both boxes. The maximum width at the floor is 66.9 in.'), ('How much does the bed hold?', 'Ford lists a cargo box volume of 65.4 cu ft for the 6.75-ft box and 78.5 cu ft for the 8-ft box.')]
+
+PAGE = {'answer': "The 2026 Ford F-250 Super Duty bed is 81.9 in long at the floor with the 6.75-ft box and 98.1 in with the 8-ft box. Both are 50.5 in wide between the wheelhouses, 66.9 in at the widest point of the floor and 21.1 in deep, according to Ford's specification sheet.", 'covers': 'Model year 2026', 'not_covered': '2025 and earlier model years. Which cab can be ordered with which box is not on this page.', 'sections': [{'id': 'box', 'h': 'Box dimensions (2026)', 'intro': 'Inches unless noted, as Ford prints them for Super Duty pickups.', 'table': {'head': ['Measurement', '6.75-ft box', '8-ft box'], 'rows': [['Inside length (at floor)', '81.9 in', '98.1 in', 1], ['Width between wheelhouses', '50.5 in', '50.5 in', 1], ['Width at floor (maximum)', '66.9 in', '66.9 in', 1], ['Inside height (at molding)', '21.1 in', '21.1 in', 1], ['Tailgate width', '60.5 in', '60.5 in', 1], ['Cargo box volume', '65.4 cu ft', '78.5 cu ft', 1]]}, 'notes': ['Ford prints one box table for the Super Duty pickup line, which the F-250 shares with the F-350 and F-450.']}], 'check': ['Measure your own bed at the floor from the bulkhead to the closed tailgate before ordering a tonneau cover or bed rack: a bedliner or bed rug changes the usable size.', 'Covers and racks are sold by box length, so confirm whether your truck has the 6.75-ft or the 8-ft box.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['tonneau-covers', 'bed-racks', 'hitches'], 'sources': [('Ford, 2026 F-Series Super Duty Pickup Technical Specifications (V 1.0, 27 Feb 2026)', 'https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Super_Duty_Pickups_Technical_Specifications_FINAL.pdf')], 'reviewed': '2026-12-03'}

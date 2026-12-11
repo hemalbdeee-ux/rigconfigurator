@@ -1,0 +1,13 @@
+"""Spec page: Chevrolet Suburban cargo space. Figures copied from Chevrolet's 2026 and 2027 Suburban model pages."""
+KEY = ('chevrolet', 'suburban', 'cargo-space')
+MAKE, MODEL, TOPIC_LABEL = 'Chevrolet', 'Suburban', 'Cargo space'
+PUBLISH = True
+PUBLISH_AT = '2026-12-05'
+
+TITLE = 'Chevy Suburban Cargo Space: 41.5 to 144.5 cu ft (2026-2027)'
+SEO_TITLE = 'Chevy Suburban Cargo Space: 41.5-144.5 cu ft (2026-2027)'
+META = "Chevrolet Suburban cargo space from Chevrolet's 2026 and 2027 pages: 41.5 cu ft behind the 3rd row, 93.8 behind the 2nd and 144.5 behind the 1st."
+
+FAQ = [('How much cargo space does a Chevy Suburban have?', "Chevrolet's 2026 and 2027 pages give 41.5 cu ft behind the 3rd row, 93.8 cu ft behind the 2nd row and 144.5 cu ft behind the 1st row."), ('What is the maximum cargo volume?', "144.5 cu ft, which Chevrolet's page gives as the space behind the first row."), ('Are the 2026 and 2027 figures the same?', 'Yes. Both Chevrolet pages print 144.5, 93.8 and 41.5 cu ft.')]
+
+PAGE = {'answer': "The Chevrolet Suburban has 41.5 cu ft of cargo space behind the third row, 93.8 cu ft behind the second row and 144.5 cu ft behind the first row, according to Chevrolet's 2026 and 2027 Suburban pages.", 'covers': 'Model years 2026 and 2027', 'not_covered': "2025 and earlier model years: Chevrolet's documents for those years are not on this page yet.", 'sections': [{'id': 'cargo', 'h': 'Cargo volume by row (2026 and 2027)', 'table': {'head': ['Measured', '2026', '2027'], 'rows': [['Behind the 3rd row', '41.5 cu ft', '41.5 cu ft', [1, 2]], ['Behind the 2nd row', '93.8 cu ft', '93.8 cu ft', [1, 2]], ['Behind the 1st row', '144.5 cu ft', '144.5 cu ft', [1, 2]]]}, 'notes': ['The three figures come from the FAQ on each Chevrolet page, where each carries a footnote mark. Chevrolet adds that cargo space is configurable and depends on placement within the vehicle.', 'Both pages also headline 144.5 cu ft as best-in-class cargo volume, again with a footnote mark.']}], 'check': ['Published cargo volume is a standard measurement, not the size of the largest box that fits. Measure the opening and the floor length for a specific item.', 'Weight is a separate limit: passengers plus cargo must stay under the payload on the door-jamb label.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['cargo-boxes', 'roof-racks', 'floor-mats'], 'sources': [('Chevrolet, 2026 Suburban model page (chevrolet.com, read 2 Dec 2026)', 'https://www.chevrolet.com/suvs/previous-year/suburban'), ('Chevrolet, 2027 Suburban model page (chevrolet.com, read 2 Dec 2026)', 'https://www.chevrolet.com/suvs/suburban')], 'reviewed': '2026-12-02'}

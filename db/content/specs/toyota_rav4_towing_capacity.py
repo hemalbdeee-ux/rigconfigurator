@@ -1,0 +1,13 @@
+"""Spec page: Toyota RAV4 towing capacity. Figures copied from Toyota's 2024 RAV4 eBrochure."""
+KEY = ('toyota', 'rav4', 'towing-capacity')
+MAKE, MODEL, TOPIC_LABEL = 'Toyota', 'RAV4', 'Towing capacity'
+PUBLISH = True
+PUBLISH_AT = '2026-12-02'
+
+TITLE = 'Toyota RAV4 Towing Capacity: 1,500 to 3,500 lb by Grade (2024)'
+SEO_TITLE = 'Toyota RAV4 Towing Capacity: 1,500 to 3,500 lb (2024)'
+META = "Toyota RAV4 towing capacity from Toyota's 2024 brochure: 1,500 lb for most gas grades, 3,500 lb for Adventure and TRD Off-Road, 1,750 lb for Hybrid."
+
+FAQ = [('How much can a 2024 Toyota RAV4 tow?', "1,500 pounds as an LE, XLE, XLE Premium or Limited, and 3,500 pounds as an Adventure or TRD Off-Road, by Toyota's 2024 brochure."), ('How much can a 2024 RAV4 Hybrid tow?', '1,750 pounds for every RAV4 Hybrid grade in the 2024 brochure.'), ('How much can a 2024 RAV4 Prime tow?', '2,500 pounds for both the Prime SE and Prime XSE in the 2024 brochure.')]
+
+PAGE = {'answer': "The 2024 Toyota RAV4 can tow 1,500 pounds in most gas grades and 3,500 pounds as an Adventure or TRD Off-Road, according to Toyota's 2024 brochure. Every RAV4 Hybrid grade is rated at 1,750 pounds and the RAV4 Prime at 2,500 pounds.", 'covers': 'Model year 2024', 'not_covered': "2019 to 2023, 2025, and the redesigned 2026 RAV4: Toyota's documents for those model years have not been read for this page yet.", 'sections': [{'id': 'towing', 'h': 'Towing capacity by grade (2024)', 'table': {'head': ['Model', 'Grades', 'Towing capacity'], 'rows': [['RAV4 (gas)', 'LE, XLE, XLE Premium, Limited', '1,500 lb', 1], ['RAV4 (gas)', 'Adventure, TRD Off-Road', '3,500 lb', 1], ['RAV4 Hybrid', 'LE, XLE, Woodland Edition, XLE Premium, SE, XSE, Limited', '1,750 lb', 1], ['RAV4 Prime', 'SE, XSE', '2,500 lb', 1]]}, 'notes': ["Toyota's footnote to the row begins: never tow beyond a vehicle's published towing capacities. It adds that the maximum you can tow depends on base curb weight plus the weight of cargo, occupants and added equipment."]}], 'check': ['Add up the trailer and everything loaded on it, then compare the total with the figure for your vehicle.', "Read the labels on the driver's door jamb: a full load of passengers and cargo leaves less for a trailer.", "Check the tongue weight limit in your owner's manual before choosing a hitch or a ball mount.", "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['hitches', 'bike-racks', 'cargo-boxes'], 'sources': [('Toyota, 2024 RAV4 eBrochure, specifications pages (PDF, toyota.com)', 'https://www.toyota.com/content/dam/toyota/brochures/pdf/2024/rav4_ebrochure.pdf')], 'reviewed': '2026-11-30'}

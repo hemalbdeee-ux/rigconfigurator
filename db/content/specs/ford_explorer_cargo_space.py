@@ -1,0 +1,13 @@
+"""Spec page: Ford Explorer cargo space. Figures copied from Ford's 2025 Explorer technical specification sheet."""
+KEY = ('ford', 'explorer', 'cargo-space')
+MAKE, MODEL, TOPIC_LABEL = 'Ford', 'Explorer', 'Cargo space'
+PUBLISH = True
+PUBLISH_AT = '2026-12-04'
+
+TITLE = 'Ford Explorer Cargo Space: 16.3 to 85.8 cu ft (2025)'
+SEO_TITLE = 'Ford Explorer Cargo Space: 16.3 to 85.8 cu ft (2025)'
+META = "Ford Explorer cargo space from Ford's 2025 spec sheet: 16.3 cu ft behind the 3rd row, 46.0 behind the 2nd, 85.8 behind the 1st (85.3 on ST and Platinum)."
+
+FAQ = [('How much cargo space does a 2025 Ford Explorer have?', '16.3 cu ft behind the third row, 46.0 cu ft behind the second row and 85.8 cu ft behind the first row on Active and ST-Line.'), ('Is cargo space different on the ST and Platinum?', 'Only behind the first row: Ford lists 85.3 cu ft for ST and Platinum against 85.8 cu ft for Active and ST-Line.'), ('How much passenger volume does the Explorer have?', 'Ford lists a total passenger volume of 152.9 cu ft for Active and ST-Line, 151.8 cu ft for ST and 146.0 cu ft for Platinum.')]
+
+PAGE = {'answer': "The 2025 Ford Explorer has 16.3 cu ft of cargo space behind the third row, 46.0 cu ft behind the second row and 85.8 cu ft behind the first row, according to Ford's specification sheet. ST and Platinum are listed at 85.3 cu ft behind the first row.", 'covers': 'Model year 2025', 'not_covered': "2026 and 2020 to 2024 model years, and earlier generations: Ford's sheets for those years are not on this page yet.", 'sections': [{'id': 'cargo', 'h': 'Cargo and passenger volume (2025)', 'table': {'head': ['Measured', 'Active', 'ST-Line', 'ST', 'Platinum'], 'rows': [['Cargo volume behind third row', '16.3 cu ft', '16.3 cu ft', '16.3 cu ft', '16.3 cu ft', 1], ['Cargo volume behind second row', '46.0 cu ft', '46.0 cu ft', '46.0 cu ft', '46.0 cu ft', 1], ['Cargo volume behind first row', '85.8 cu ft', '85.8 cu ft', '85.3 cu ft', '85.3 cu ft', 1], ['Total passenger volume', '152.9 cu ft', '152.9 cu ft', '151.8 cu ft', '146.0 cu ft', 1]]}, 'notes': ["Trim order follows Ford's column order: Active, ST-Line, ST, Platinum."]}], 'check': ['These are volumes, not floor sizes. Measure the load floor of your own vehicle before buying a liner or a crate.', 'Cargo weight counts against the payload on the door-jamb label, together with passengers.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['cargo-boxes', 'roof-racks', 'floor-mats'], 'sources': [('Ford, 2025 Explorer Technical Specifications (fromtheroad.ford.com)', 'https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-Explorer-Technical-Specs.pdf')], 'reviewed': '2026-12-01'}

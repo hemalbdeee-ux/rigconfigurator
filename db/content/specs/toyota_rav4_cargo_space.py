@@ -1,0 +1,13 @@
+"""Spec page: Toyota RAV4 cargo space. Figures copied from Toyota's 2024 RAV4 eBrochure."""
+KEY = ('toyota', 'rav4', 'cargo-space')
+MAKE, MODEL, TOPIC_LABEL = 'Toyota', 'RAV4', 'Cargo space'
+PUBLISH = True
+PUBLISH_AT = '2026-12-03'
+
+TITLE = 'Toyota RAV4 Cargo Space: 37.5 cu ft Behind Rear Seat, 69.8 Max (2024)'
+SEO_TITLE = 'Toyota RAV4 Cargo Space: 37.5 / 69.8 cu ft (2024)'
+META = "Toyota RAV4 cargo space from Toyota's 2024 brochure: 37.5 or 37.6 cu ft behind the rear seat by grade, 69.8 cu ft behind the front seats; Prime 33.5."
+
+FAQ = [('How much cargo space does a 2024 Toyota RAV4 have?', "37.5 or 37.6 cubic feet behind the rear seat, depending on grade, and 69.8 cubic feet behind the front seats, by Toyota's 2024 brochure."), ('Does the RAV4 Hybrid have less cargo space?', "Not in Toyota's 2024 figures: the Hybrid grades are listed at the same 37.5 or 37.6 cubic feet behind the rear seat and 69.8 behind the front seats."), ('How much cargo space does the 2024 RAV4 Prime have?', '33.5 cubic feet behind the rear seat and 69.8 cubic feet behind the front seats, for both Prime grades.')]
+
+PAGE = {'answer': "The 2024 Toyota RAV4 has 37.5 or 37.6 cubic feet of cargo space behind the rear seat, depending on grade, and 69.8 cubic feet behind the front seats, according to Toyota's 2024 brochure. The RAV4 Prime has 33.5 cubic feet behind the rear seat.", 'covers': 'Model year 2024', 'not_covered': "2019 to 2023, 2025, and the redesigned 2026 RAV4: Toyota's documents for those model years have not been read for this page yet.", 'sections': [{'id': 'cargo', 'h': 'Cargo volume by grade (2024)', 'table': {'head': ['Grades', 'Behind front seats', 'Behind rear seat'], 'rows': [['LE, Adventure, TRD Off-Road, Hybrid LE, Hybrid Woodland Edition', '69.8 cu ft', '37.6 cu ft', 1], ['XLE, XLE Premium, Limited, Hybrid XLE, Hybrid XLE Premium, Hybrid SE, Hybrid XSE, Hybrid Limited', '69.8 cu ft', '37.5 cu ft', 1], ['Prime SE, Prime XSE', '69.8 cu ft', '33.5 cu ft', 1]]}, 'notes': ["Toyota prints the row as 'Cargo volume behind front/rear seat', in cubic feet, and does not describe the seat position further."]}], 'check': ['Maker cargo figures are volumes, not the size of the opening: measure a bulky item against the hatch opening and floor length of your own vehicle.', "Check the roof and cargo load limits in your owner's manual before adding a roof box or a hitch carrier.", "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['cargo-boxes', 'roof-racks', 'floor-mats', 'bike-racks'], 'sources': [('Toyota, 2024 RAV4 eBrochure, specifications pages (PDF, toyota.com)', 'https://www.toyota.com/content/dam/toyota/brochures/pdf/2024/rav4_ebrochure.pdf')], 'reviewed': '2026-11-30'}

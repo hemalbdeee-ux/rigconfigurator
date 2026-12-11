@@ -1,0 +1,13 @@
+"""Spec page: Jeep Wrangler ground clearance. Figures copied from Jeep's 2026 Wrangler Capability page on jeep.com and Jeep's 2014 Wrangler Buyer's Guide."""
+KEY = ('jeep', 'wrangler', 'ground-clearance')
+MAKE, MODEL, TOPIC_LABEL = 'Jeep', 'Wrangler', 'Ground clearance'
+PUBLISH = True
+PUBLISH_AT = '2026-12-02'
+
+TITLE = 'Jeep Wrangler Ground Clearance: 11.1 in on the 392 (2026), 10 in Rubicon (2014)'
+SEO_TITLE = 'Jeep Wrangler Ground Clearance: 11.1 in on 392 (2026)'
+META = 'Jeep Wrangler ground clearance from Jeep: 11.1 inches in the 2026 Wrangler 392 section of jeep.com and 10 inches for the 2014 Rubicon.'
+
+FAQ = [('What is the ground clearance of a 2026 Jeep Wrangler?', "Jeep's 2026 Capability page prints 11.1 inches of ground clearance in its section on the Wrangler 392. It prints no figure for the other trims."), ('What was the ground clearance of a 2014 Wrangler?', "10 inches at curb weight, in a table Jeep heads 2-door/4-door Rubicon, by the 2014 Buyer's Guide."), ('Does every Wrangler have the same clearance?', "No. Tire size and suspension differ by trim and package, and Jeep's pages give one figure per model year only. Your owner's manual has the specifications for your own vehicle.")]
+
+PAGE = {'answer': 'Jeep lists 11.1 inches of ground clearance for the 2026 Wrangler in its section on the Wrangler 392, and 10 inches at curb weight for the 2014 Wrangler Rubicon.', 'covers': 'Model years 2014 (Rubicon) and 2026 (Wrangler 392)', 'not_covered': "2015 to 2025 and 2027, and every trim other than the two named: Jeep's documents read for this page print no other ground clearance figure.", 'sections': [{'id': 'clearance', 'h': 'Ground clearance', 'table': {'head': ['Model year', 'Where Jeep prints it', 'Ground clearance'], 'rows': [['2026', 'Capability page, section on the Wrangler 392 (6.4L V8)', '11.1 in', 1], ['2014', 'Exterior table headed 2-door/4-door Rubicon, at curb weight', '10 in', 2]]}, 'notes': ["Jeep's 2026 page shows the 11.1-inch figure beside its text on the 392 and does not name a trim on the figure itself."]}], 'check': ['Ground clearance changes with tire size, suspension and load: a loaded vehicle sits lower than the published figure.', "For your own vehicle, check the trim and equipment against the specifications in your owner's manual.", "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['lift-kits', 'running-boards', 'led-light-bars'], 'sources': [('Jeep, 2026 Jeep Wrangler Capability (jeep.com, read 30 Nov 2026)', 'https://www.jeep.com/wrangler/capability.html'), ("Jeep, 2014 Wrangler Buyer's Guide, specifications (PDF, jeep.com)", 'https://www.jeep.com/assets/pdf/wrangler_specs.pdf')], 'reviewed': '2026-11-30'}

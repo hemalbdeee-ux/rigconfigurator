@@ -1,0 +1,13 @@
+"""Spec page: Ford Bronco Sport oil capacity. Figures copied from Ford's 2025 Bronco Sport technical specification sheet. The sheet prints no oil grade."""
+KEY = ('ford', 'bronco-sport', 'oil-type-capacity')
+MAKE, MODEL, TOPIC_LABEL = 'Ford', 'Bronco Sport', 'Oil capacity'
+PUBLISH = True
+PUBLISH_AT = '2026-12-04'
+
+TITLE = 'Ford Bronco Sport Oil Capacity: 5 or 6.1 Quarts (2025)'
+SEO_TITLE = 'Ford Bronco Sport Oil Capacity: 5 or 6.1 Quarts (2025)'
+META = "Ford Bronco Sport engine oil capacity from Ford's 2025 spec sheet: 5 quarts for the 1.5L EcoBoost and 6.1 quarts for the 2.0L Badlands, with filter."
+
+FAQ = [('How much oil does a 2025 Ford Bronco Sport take?', '5 quarts with the 1.5L EcoBoost and 6.1 quarts with the 2.0L EcoBoost in the Badlands, each with filter.'), ('What oil type does the Bronco Sport use?', "Ford's specification sheet does not print an oil grade. The viscosity and specification are in the capacities section of the owner's manual and on the oil filler cap."), ('Which Bronco Sport has the 2.0L engine?', "On Ford's 2025 sheet the 2.0L EcoBoost column is the Badlands, including the Badlands Sasquatch Package.")]
+
+PAGE = {'answer': "The 2025 Ford Bronco Sport takes 5 quarts of engine oil with the 1.5L EcoBoost and 6.1 quarts with the 2.0L EcoBoost (Badlands), both with filter, according to Ford's specification sheet. The sheet does not name an oil grade.", 'covers': 'Model year 2025', 'not_covered': "2026 and 2021 to 2024 model years: Ford's sheets for those years are not on this page yet. Oil viscosity and specification: not printed on Ford's specification sheet.", 'sections': [{'id': 'oil', 'h': 'Engine oil capacity by engine (2025)', 'table': {'head': ["Model column on Ford's sheet", 'Oil capacity (with filter)'], 'rows': [['Big Bend, Outer Banks, Heritage, Free Wheeling / Outer Banks Sasquatch Package (1.5L)', '5 quarts', 1], ['Badlands / Badlands Sasquatch Package (2.0L)', '6.1 quarts', 1]]}, 'notes': ['Ford prints the row as "Oil capacity (with filter)". No viscosity grade or oil specification appears on the sheet.']}], 'check': ["Take the oil viscosity and specification from the capacities section of your owner's manual; the oil filler cap usually repeats the viscosity.", 'After a change, fill to a little under the listed capacity, run the engine briefly, wait, then top up to the dipstick mark.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['floor-mats', 'seat-covers'], 'sources': [('Ford, 2025 Bronco Sport Technical Specifications (fromtheroad.ford.com)', 'https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Bronco-Sport-Technical-Specs.pdf')], 'reviewed': '2026-12-02'}

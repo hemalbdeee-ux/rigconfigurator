@@ -1,0 +1,13 @@
+"""Spec page: Kia Sorento cargo space. Figures copied from Kia America's 2027 Sorento page and 2022 Sorento brochure."""
+KEY = ('kia', 'sorento', 'cargo-space')
+MAKE, MODEL, TOPIC_LABEL = 'Kia', 'Sorento', 'Cargo space'
+PUBLISH = True
+PUBLISH_AT = '2026-12-07'
+
+TITLE = 'Kia Sorento Cargo Space Behind Each Row (2022, 2027)'
+SEO_TITLE = 'Kia Sorento Cargo Space Behind Each Row (2022, 2027)'
+META = 'Kia Sorento cargo space from Kia: 12.6 cu ft behind the third row, 38.5 to 45.0 behind the second and 75.5 cu ft maximum for 2022; 75.5 cu ft for 2027.'
+
+FAQ = [('How much cargo space does a Kia Sorento have?', "Kia's 2022 brochure lists 12.6 cu ft behind the third row, 38.5 to 45.0 cu ft behind the second row and 75.5 cu ft behind the first row."), ('What is the maximum for the 2027 Sorento?', 'Kia lists up to 75.5 cu ft with the second and third rows folded flat.'), ('Why is the second-row figure a range?', "Kia's brochure prints 38.5 to 45.0 cu ft and does not say which configuration gives which end of the range.")]
+
+PAGE = {'answer': 'The Kia Sorento has 12.6 cu ft of cargo space behind the third row, 38.5 to 45.0 cu ft behind the second row and 75.5 cu ft behind the first row, according to Kia for the 2022 model year. Kia lists the same 75.5 cu ft maximum for 2027.', 'covers': 'Model years 2022 and 2027', 'not_covered': 'Model years 2023 to 2026, and 2021 and earlier. For 2027 only the maximum is printed on the Kia page read; the figures behind the second and third rows are not.', 'sections': [{'id': 'y2027', 'h': 'Maximum cargo space (2027)', 'table': {'head': ['Seat position', 'Cargo space'], 'rows': [['2nd and 3rd rows folded flat', 'up to 75.5 cu ft', 1]]}}, {'id': 'y2022', 'h': 'Cargo volume behind each row (2022)', 'table': {'head': ['Position', 'Cargo volume'], 'rows': [['Behind 1st row', '75.5 cu ft', 2], ['Behind 2nd row', '38.5–45.0 cu ft', 2], ['Behind 3rd row', '12.6 cu ft', 2]]}, 'notes': ['Kia prints one line for all 2022 trims and engines.']}], 'check': ['For a cargo liner or organizer, measure the floor of your own vehicle with the seats in the position you will use.', 'Cargo weight counts against the payload on the door-jamb label, together with passengers.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['cargo-boxes', 'roof-racks', 'floor-mats'], 'sources': [('Kia America, 2027 Sorento model page (kia.com, read 4 Dec 2026)', 'https://www.kia.com/us/en/sorento'), ('Kia America, 2022 Sorento brochure (kia.com PDF, read 4 Dec 2026)', 'https://www.kia.com/content/dam/kia/us/brochures/brochure_sorento_2022.pdf')], 'reviewed': '2026-12-04'}

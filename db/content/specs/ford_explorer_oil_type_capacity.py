@@ -1,0 +1,13 @@
+"""Spec page: Ford Explorer oil capacity. Figures copied from Ford's 2025 Explorer technical specification sheet. The sheet prints no oil grade."""
+KEY = ('ford', 'explorer', 'oil-type-capacity')
+MAKE, MODEL, TOPIC_LABEL = 'Ford', 'Explorer', 'Oil capacity'
+PUBLISH = True
+PUBLISH_AT = '2026-12-04'
+
+TITLE = 'Ford Explorer Oil Capacity: 5.0 or 6.5 Quarts (2025)'
+SEO_TITLE = 'Ford Explorer Oil Capacity: 5.0 or 6.5 Quarts (2025)'
+META = "Ford Explorer oil capacity from Ford's 2025 spec sheet: 5.0 quarts for the 2.3L EcoBoost I-4 and 6.5 quarts for the 3.0L EcoBoost V6, with new filter."
+
+FAQ = [('How much oil does a 2025 Ford Explorer take?', '5.0 quarts with the 2.3L EcoBoost I-4 and 6.5 quarts with the 3.0L EcoBoost V6, each with a new oil filter.'), ('What oil type does the Explorer use?', "Ford's specification sheet does not print an oil grade. The viscosity and specification are in the capacities section of the owner's manual and on the oil filler cap."), ('Does the capacity include the filter?', 'Yes. Ford prints both figures as "with new oil filter".')]
+
+PAGE = {'answer': "The 2025 Ford Explorer takes 5.0 quarts of engine oil with the 2.3L EcoBoost I-4 and 6.5 quarts with the 3.0L EcoBoost V6, both with a new oil filter, according to Ford's specification sheet. The sheet does not name an oil grade.", 'covers': 'Model year 2025', 'not_covered': "2026 and 2020 to 2024 model years, and earlier generations: Ford's sheets for those years are not on this page yet. Oil viscosity and specification: not printed on Ford's specification sheet.", 'sections': [{'id': 'oil', 'h': 'Engine oil capacity by engine (2025)', 'table': {'head': ['Engine', 'Oil capacity'], 'rows': [['2.3L EcoBoost I-4', '5.0 quarts with new oil filter', 1], ['3.0L EcoBoost V6', '6.5 quarts with new oil filter', 1]]}, 'notes': ['Ford prints the row as "Oil capacity" in the engine details table. No viscosity grade or oil specification appears on the sheet.']}], 'check': ["Take the oil viscosity and specification from the capacities section of your owner's manual; the oil filler cap usually repeats the viscosity.", 'After a change, fill to a little under the listed capacity, run the engine briefly, wait, then top up to the dipstick mark.', "The engine is named on the window sticker and in the owner's manual.", "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['floor-mats', 'seat-covers'], 'sources': [('Ford, 2025 Explorer Technical Specifications (fromtheroad.ford.com)', 'https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-Explorer-Technical-Specs.pdf')], 'reviewed': '2026-12-02'}

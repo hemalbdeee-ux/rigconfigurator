@@ -1,0 +1,13 @@
+"""Spec page: Ford Explorer towing capacity. Figures copied from Ford's 2025 Explorer technical specification sheet."""
+KEY = ('ford', 'explorer', 'towing-capacity')
+MAKE, MODEL, TOPIC_LABEL = 'Ford', 'Explorer', 'Towing capacity'
+PUBLISH = True
+PUBLISH_AT = '2026-12-04'
+
+TITLE = 'Ford Explorer Towing Capacity: 5,000 lb (2025)'
+SEO_TITLE = 'Ford Explorer Towing Capacity: 5,000 lb (2025)'
+META = "Ford Explorer towing capacity from Ford's 2025 spec sheet: a 5,000 lb maximum loaded trailer weight with the 2.3L EcoBoost I-4 and the 3.0L EcoBoost V6."
+
+FAQ = [('How much can a 2025 Ford Explorer tow?', "5,000 lb. Ford's 2025 specification sheet prints that maximum loaded trailer weight for both engines."), ('Does the 3.0L V6 tow more than the 2.3L?', 'No. Ford prints 5,000 lbs. under the 2.3-liter EcoBoost I-4 and under the 3.0-liter EcoBoost V6.'), ('Does the Explorer need a tow package for 5,000 lb?', "Ford's specification sheet states no package next to the figure. The towing section of the owner's manual gives the equipment the rating depends on."), ('What is the tongue weight limit?', "The sheet does not print one. Look it up in your owner's manual.")]
+
+PAGE = {'answer': "The 2025 Ford Explorer tows up to 5,000 lb, according to Ford's specification sheet. The maximum loaded trailer weight is the same with the 2.3L EcoBoost I-4 and the 3.0L EcoBoost V6.", 'covers': 'Model year 2025', 'not_covered': "2026 and 2020 to 2024 model years, and earlier generations: Ford's sheets for those years are not on this page yet.", 'sections': [{'id': 'towing', 'h': 'Towing specifications (2025)', 'table': {'head': ['Engine', 'Axle ratio', 'Maximum loaded trailer weight'], 'rows': [['2.3L EcoBoost I-4', '3.58', '5,000 lb', 1], ['3.0L EcoBoost V6', '3.31 (Platinum) / 3.58 (ST)', '5,000 lb', 1]]}, 'notes': ['Ford prints no footnote, package requirement or tongue weight in its towing specifications table.']}], 'check': ["Use the towing section of your owner's manual: it gives the tongue weight and the equipment the rating depends on.", "Add the trailer's tongue weight to passengers and cargo and keep the total under the payload on the door-jamb label.", 'A hitch receiver has its own weight rating stamped on it. The lowest rating in the chain is your limit.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['hitches', 'bike-racks', 'cargo-boxes'], 'sources': [('Ford, 2025 Explorer Technical Specifications (fromtheroad.ford.com)', 'https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-Explorer-Technical-Specs.pdf')], 'reviewed': '2026-12-01'}

@@ -1,0 +1,13 @@
+"""Spec page: GMC Sierra 1500 gas tank size. Figures copied from GM's 2027 Sierra 1500 specifications release."""
+KEY = ('gmc', 'sierra-1500', 'gas-tank-size')
+MAKE, MODEL, TOPIC_LABEL = 'GMC', 'Sierra 1500', 'Gas tank size'
+PUBLISH = True
+PUBLISH_AT = '2026-12-07'
+
+TITLE = 'GMC Sierra 1500 Gas Tank Size by Cab (2027)'
+SEO_TITLE = 'GMC Sierra 1500 Gas Tank Size by Cab (2027)'
+META = "GMC Sierra 1500 fuel tank size from GM's 2027 specifications: an available 28-gallon tank on the Regular Cab and 34 gallons on Double Cab and Crew Cab."
+
+FAQ = [('How big is the gas tank on a 2027 GMC Sierra 1500?', "GM's 2027 specifications list an available 28-gallon tank for the Regular Cab and an available 34-gallon tank for the Double Cab and Crew Cab, each marked approximate."), ('Which engines get the 34-gallon tank?', 'GM says the new 34-gallon fuel tank is available with the V8 engines and the Duramax diesel.'), ('What about 2026 and earlier?', 'The GMC pages and guide read for this page print no fuel tank capacity for the 2024 or 2026 Sierra 1500.')]
+
+PAGE = {'answer': "The 2027 GMC Sierra 1500 has an available 28-gallon fuel tank as a Regular Cab and an available 34-gallon tank as a Double Cab or Crew Cab, according to GM's specifications. GM marks each figure as approximate.", 'covers': 'Model year 2027', 'not_covered': "2026 and earlier model years: GMC's 2026 Sierra 1500 pages and its 2024 guide print no fuel tank capacity. The tank size of the 2027 2.7L engine in Double Cab and Crew Cab trucks is not stated separately.", 'sections': [{'id': 'y2027', 'h': 'Fuel tank capacity by cab (2027)', 'table': {'head': ['Cab', 'Fuel tank capacity GM lists'], 'rows': [['Regular Cab', 'Available 28-gallon', 1], ['Double Cab', 'Available 34-gallon', 1], ['Crew Cab', 'Available 34-gallon', 1]]}, 'notes': ['GM prints "(approx.)" after each figure.', 'GM says a new 34-gallon fuel tank is available with the V8 engines and the Duramax diesel, and that the diesel with this tank offers more than 900 miles of GM-estimated highway range.']}], 'check': ["The fuel capacity of your own truck is in the capacities table of your owner's manual.", 'A fill from the low-fuel warning takes less than the full tank capacity because some fuel remains in the tank.', "Your owner's manual and the labels on your own vehicle override this page."], 'related': ['tonneau-covers', 'running-boards'], 'sources': [('GM News, GMC announces full specifications for the 2027 Sierra 1500 (news.gm.com, read 4 Dec 2026)', 'https://news.gm.com/home.detail.html/Pages/news/us/en/2026/sep/0922-next-generation-2027-Sierra-1500.html')], 'reviewed': '2026-12-04'}
